@@ -1,0 +1,29 @@
+# Api keys
+.env
+.env.*
+
+# Entornos
+.venv/
+venv/
+env/
+
+# Locales
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Streamlit / caches
+.streamlit/secrets.toml
+.streamlit/*.json
+
+# Vectorstore / indexes
+vectorstore/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS 
+.DS_Store
+Thumbs.db
