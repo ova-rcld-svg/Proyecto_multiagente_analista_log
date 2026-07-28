@@ -171,3 +171,15 @@ pytest -q
 ## Estado del proyecto
 
 Este repositorio ya incorpora una versión funcional del flujo de agente, con interfaz web, RAG documental y análisis de datos sobre archivos tabulares. La documentación se ha actualizado para reflejar el diseño actual y los pasos de ejecución reales del proyecto.
+
+## Capturas del deploy
+
+![alt text](image-2.png)
+
+![alt text](image-3.png)
+
+![alt text](image-4.png)
+
+## Direccion de la app realizado el deploy en Stremlit
+
+https://gcpxiatgpmuz7sgxk5ghev.streamlit.app/
